@@ -2,6 +2,8 @@
 
 Bản sao tạm thời của các mô hình mà thư viện BMC_STT dùng, để ứng dụng tải về. Giữ nguyên tệp gốc, không sửa đổi.
 
+Thư mục `tienla/` theo đường dẫn mà thư viện dùng hiện nay; `doanhlt/` và `cun-research/` giữ cho bản thư viện cũ.
+
 | Mô hình | Nguồn (Hugging Face) | Giấy phép |
 |---|---|---|
 | Nhận dạng, lượt 1 | [doanhlt/cabin-asr-vi-zipformer-streaming-r1](https://huggingface.co/doanhlt/cabin-asr-vi-zipformer-streaming-r1) | Apache-2.0 |

@@ -1,0 +1,325 @@
+{
+ "name": "cuncapu",
+ "version": "v1.0.0",
+ "format": "onnx",
+ "opset": 17,
+ "file": "cun-capu.onnx",
+ "bytes": 6038859,
+ "sha256": "c14c5b8f146d9423d37b5b7e12cc9741240019095431d340378240319a4f0987",
+ "vocab_sha256": "e9bc783a336ec9396e20891bd877b1a35d41db51d8434b20f946117e5660de7f",
+ "quantization": "int8-dynamic",
+ "params": 5958955,
+ "labels": {
+  "punct": [
+   "NONE",
+   ",",
+   ".",
+   ":",
+   "?",
+   "!"
+  ],
+  "case": [
+   "lower",
+   "capital",
+   "upper",
+   "capital_1",
+   "upper_-1"
+  ]
+ },
+ "inputs": [
+  "syll_ids",
+  "char_ids",
+  "char_mask",
+  "feats",
+  "mask"
+ ],
+ "outputs": [
+  "punct_logits",
+  "case_logits"
+ ],
+ "artifacts": [
+  {
+   "profile": "balanced",
+   "precision": "int8",
+   "file": "cun-capu.onnx",
+   "bytes": 6038859,
+   "sha256": "c14c5b8f146d9423d37b5b7e12cc9741240019095431d340378240319a4f0987",
+   "params": 5958955,
+   "quantization": "int8-dynamic",
+   "recommended": true,
+   "metrics": {
+    "gold": {
+     "punct_acc": 0.9775,
+     "case_acc": 0.9925,
+     "both_acc": 0.97,
+     "sentence_exact": 0.76,
+     "sentences": 25
+    },
+    "silver_test": {
+     "punct_acc": 0.9837,
+     "case_acc": 0.9933,
+     "both_acc": 0.9773,
+     "sentence_exact": 0.7249,
+     "sentences": 2021
+    },
+    "wiki_test": {
+     "punct_acc": 0.9402,
+     "case_acc": 0.9496,
+     "both_acc": 0.8946,
+     "sentence_exact": 0.2383,
+     "sentences": 873
+    },
+    "wiki2_test": {
+     "punct_acc": 0.9448,
+     "case_acc": 0.9551,
+     "both_acc": 0.9054,
+     "sentence_exact": 0.2701,
+     "sentences": 833
+    }
+   }
+  },
+  {
+   "profile": "balanced",
+   "precision": "fp32",
+   "file": "cun-capu-max.onnx",
+   "bytes": 23855690,
+   "sha256": "185e135bc4e07a9f88b8ecb13c97fd1744eb5ecded021acc6a1e5c067c3dc7e4",
+   "params": 5958955,
+   "quantization": "fp32",
+   "recommended": false,
+   "metrics": {
+    "gold": {
+     "punct_acc": 0.9775,
+     "case_acc": 0.9925,
+     "both_acc": 0.97,
+     "sentence_exact": 0.76,
+     "sentences": 25
+    },
+    "silver_test": {
+     "punct_acc": 0.9838,
+     "case_acc": 0.9934,
+     "both_acc": 0.9775,
+     "sentence_exact": 0.7264,
+     "sentences": 2021
+    },
+    "wiki_test": {
+     "punct_acc": 0.9406,
+     "case_acc": 0.9492,
+     "both_acc": 0.8945,
+     "sentence_exact": 0.2383,
+     "sentences": 873
+    },
+    "wiki2_test": {
+     "punct_acc": 0.9449,
+     "case_acc": 0.9553,
+     "both_acc": 0.9054,
+     "sentence_exact": 0.2701,
+     "sentences": 833
+    }
+   }
+  },
+  {
+   "profile": "compact",
+   "precision": "int8",
+   "file": "cun-capu-lite.onnx",
+   "bytes": 2212333,
+   "sha256": "b3e8d83baa20827ad86c79b864565a87b37b12d9cb011683358a7ee3986d60e8",
+   "params": 2154235,
+   "quantization": "int8-dynamic",
+   "recommended": false,
+   "metrics": {
+    "gold": {
+     "punct_acc": 0.9813,
+     "case_acc": 0.9925,
+     "both_acc": 0.9738,
+     "sentence_exact": 0.76,
+     "sentences": 25
+    },
+    "silver_test": {
+     "punct_acc": 0.984,
+     "case_acc": 0.9929,
+     "both_acc": 0.9773,
+     "sentence_exact": 0.7249,
+     "sentences": 2021
+    },
+    "wiki_test": {
+     "punct_acc": 0.9372,
+     "case_acc": 0.9489,
+     "both_acc": 0.892,
+     "sentence_exact": 0.2371,
+     "sentences": 873
+    },
+    "wiki2_test": {
+     "punct_acc": 0.9456,
+     "case_acc": 0.95,
+     "both_acc": 0.9013,
+     "sentence_exact": 0.2785,
+     "sentences": 833
+    }
+   }
+  }
+ ],
+ "metrics": {
+  "balanced-int8": {
+   "gold": {
+    "punct_acc": 0.9775,
+    "case_acc": 0.9925,
+    "both_acc": 0.97,
+    "sentence_exact": 0.76,
+    "sentences": 25
+   },
+   "silver_test": {
+    "punct_acc": 0.9837,
+    "case_acc": 0.9933,
+    "both_acc": 0.9773,
+    "sentence_exact": 0.7249,
+    "sentences": 2021
+   },
+   "wiki_test": {
+    "punct_acc": 0.9402,
+    "case_acc": 0.9496,
+    "both_acc": 0.8946,
+    "sentence_exact": 0.2383,
+    "sentences": 873
+   },
+   "wiki2_test": {
+    "punct_acc": 0.9448,
+    "case_acc": 0.9551,
+    "both_acc": 0.9054,
+    "sentence_exact": 0.2701,
+    "sentences": 833
+   }
+  },
+  "balanced-fp32": {
+   "gold": {
+    "punct_acc": 0.9775,
+    "case_acc": 0.9925,
+    "both_acc": 0.97,
+    "sentence_exact": 0.76,
+    "sentences": 25
+   },
+   "silver_test": {
+    "punct_acc": 0.9838,
+    "case_acc": 0.9934,
+    "both_acc": 0.9775,
+    "sentence_exact": 0.7264,
+    "sentences": 2021
+   },
+   "wiki_test": {
+    "punct_acc": 0.9406,
+    "case_acc": 0.9492,
+    "both_acc": 0.8945,
+    "sentence_exact": 0.2383,
+    "sentences": 873
+   },
+   "wiki2_test": {
+    "punct_acc": 0.9449,
+    "case_acc": 0.9553,
+    "both_acc": 0.9054,
+    "sentence_exact": 0.2701,
+    "sentences": 833
+   }
+  },
+  "compact-int8": {
+   "gold": {
+    "punct_acc": 0.9813,
+    "case_acc": 0.9925,
+    "both_acc": 0.9738,
+    "sentence_exact": 0.76,
+    "sentences": 25
+   },
+   "silver_test": {
+    "punct_acc": 0.984,
+    "case_acc": 0.9929,
+    "both_acc": 0.9773,
+    "sentence_exact": 0.7249,
+    "sentences": 2021
+   },
+   "wiki_test": {
+    "punct_acc": 0.9372,
+    "case_acc": 0.9489,
+    "both_acc": 0.892,
+    "sentence_exact": 0.2371,
+    "sentences": 873
+   },
+   "wiki2_test": {
+    "punct_acc": 0.9456,
+    "case_acc": 0.95,
+    "both_acc": 0.9013,
+    "sentence_exact": 0.2785,
+    "sentences": 833
+   }
+  }
+ },
+ "train_metrics": {
+  "dev": {
+   "punct_acc": 0.9797739281653401,
+   "case_acc": 0.9877867701157114,
+   "both_acc": 0.9678951240719684,
+   "sentence_exact": 0.5444624090541633,
+   "tokens": 224265,
+   "punct_macroF1": 0.748,
+   "case_macroF1": 0.9427,
+   "punct_f1": {
+    "NONE": 0.9913,
+    ",": 0.7225,
+    ".": 0.8885,
+    ":": 0.527,
+    "?": 0.6105,
+    "!": 0.0
+   },
+   "case_f1": {
+    "lower": 0.9935,
+    "capital": 0.8971,
+    "upper": 0.88,
+    "capital_1": 1.0,
+    "upper_-1": 0.0
+   },
+   "composite": 0.8033
+  },
+  "dev_long": {
+   "punct_acc": 0.9724009840499194,
+   "case_acc": 0.9797161895762394,
+   "both_acc": 0.952508186839147,
+   "sentence_exact": 0.295526149968494,
+   "tokens": 61379,
+   "punct_macroF1": 0.6349,
+   "case_macroF1": 0.5966,
+   "punct_f1": {
+    "NONE": 0.9888,
+    ",": 0.6333,
+    ".": 0.7364,
+    ":": 0.2353,
+    "?": 0.5806,
+    "!": 0.0
+   },
+   "case_f1": {
+    "lower": 0.9893,
+    "capital": 0.8004,
+    "upper": 0.0,
+    "capital_1": 0.0,
+    "upper_-1": 0.0
+   },
+   "composite": 0.6555
+  },
+  "best_epoch": 4,
+  "params": 5958955,
+  "vocab": 14630,
+  "emb_size": 18727,
+  "select_score": 0.7294,
+  "train_recipe": {
+   "epochs_planned": 4,
+   "lr": 0.001,
+   "batch_size": 64,
+   "seed": 13,
+   "label_smooth": 0.03,
+   "punct_weight_cap": 2.2,
+   "case_weight_cap": 2.0,
+   "select": "composite",
+   "arch": "tcn",
+   "train_rows": 699730
+  }
+ },
+ "license_note": "CC-BY-SA-4.0 (weights) with attribution; Apache-2.0 (code); see MODEL_LICENSE.md",
+ "note": "All artifacts in this release share the single vocab.json above. Never pair a .onnx with another release's vocab."
+}
